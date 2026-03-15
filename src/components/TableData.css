@@ -1,0 +1,40 @@
+.card {
+    padding: 2rem 4rem;
+    border-radius: 11px;
+    box-shadow: 5px 5px 10px #888888;
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-input>input {
+    border-radius: 11px;
+    height: 2rem;
+}
+
+.btn {
+    height: fit-content;
+    margin: 0.5rem 0.5rem 1rem 0.5rem;
+}
+
+table {
+    margin: 1rem;
+    width: 100%;
+    border: 1px solid darkgray;
+    border-radius: 11px;
+}
+
+th,
+td {
+    text-align: center;
+}
